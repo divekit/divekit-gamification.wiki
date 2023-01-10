@@ -1,1 +1,3 @@
-Welcome to the divekit-gamification wiki!
+# Installation and Setup
+### [Getting Started](https://github.com/divekit/divekit-gamification/wiki/Getting-Started)
+### [Settings and Environment](https://github.com/divekit/divekit-gamification/wiki/Settings-and-Environment)
