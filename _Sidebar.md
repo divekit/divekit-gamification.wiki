@@ -1,7 +1,8 @@
-* Installation and Setup
+Installation and Setup
   * [Getting Started](https://github.com/divekit/divekit-gamification/wiki/Getting-Started)
   * [Settings and Environment](https://github.com/divekit/divekit-gamification/wiki/Settings-and-Environment)
-* [Backend](https://github.com/divekit/divekit-gamification/wiki/Backend#serializers)
+
+[Backend](https://github.com/divekit/divekit-gamification/wiki/Backend#serializers)
   * [Authentication](https://github.com/divekit/divekit-gamification/wiki/Authentication)
   * Permissions
   * Badges
@@ -11,7 +12,8 @@
   * Swagger Scheme
   * Bot
   * Uploads
-* Frontend
+
+Frontend
   * Communcation With Backend
   * Pages
     * Community Page
